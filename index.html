@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>域名转换器 · DomainKit</title>
+<link rel="stylesheet" href="style.css">
+<main class="wrap">
+  <h1>域名转换器</h1>
+  <p>在 Unicode 域名与 Punycode 编码之间实时转换。</p>
+  <section>
+    <div class="row"><b>转换方向</b><div class="tabs"><button id="encode">U-label → A-label</button><button id="decode">A-label → U-label</button></div></div>
+    <div class="fields">
+      <div><label for="source" id="inputLabel"></label><textarea id="source" spellcheck="false" autocapitalize="off">例子.中国</textarea><button id="clear">清空输入</button></div>
+      <span aria-hidden="true">→</span>
+      <div><label for="result" id="outputLabel"></label><textarea id="result" readonly></textarea><div class="actions"><small id="status" role="status"></small><button id="copy">复制结果</button></div></div>
+    </div>
+    <div class="examples">试用示例 <button>例子.中国</button><button>bücher.de</button><button>日本語.jp</button></div>
+  </section>
+  <h2>标签说明</h2>
+  <aside><article><i>文</i><div><b>U-label</b><p>以 Unicode 字符显示的国际化域名标签，例如「中国」。</p></div></article><article><i>Aa</i><div><b>A-label</b><p>以 xn-- 开头的 ASCII 标签，例如「中国」对应 xn--fiqs8s。</p></div></article></aside>
+</main>
+<script src="vendor/punycode.js"></script>
+<script src="app.js"></script>
+</html>
