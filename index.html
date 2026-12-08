@@ -10,7 +10,7 @@
   <section>
     <div class="row"><b>转换方向</b><div class="tabs"><button id="encode">U-label → A-label</button><button id="decode">A-label → U-label</button></div></div>
     <div class="fields">
-      <div><label for="source" id="inputLabel"></label><textarea id="source" spellcheck="false" autocapitalize="off">例子.中国</textarea><button id="clear">清空输入</button></div>
+      <div><label for="source" id="inputLabel"></label><textarea id="source" aria-describedby="inputError" spellcheck="false" autocapitalize="off">例子.中国</textarea><small id="inputError" role="status"></small><button id="clear">清空输入</button></div>
       <span aria-hidden="true">→</span>
       <div><label for="result" id="outputLabel"></label><textarea id="result" readonly></textarea><div class="actions"><small id="status" role="status"></small><button id="copy">复制结果</button></div></div>
     </div>

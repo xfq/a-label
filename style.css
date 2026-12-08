@@ -22,6 +22,8 @@ button[aria-pressed=true] { background:#205e47; color:white }
 .fields { display:grid; grid-template-columns:minmax(0,1fr) 24px minmax(0,1fr); align-items:center; gap:12px; padding-block:26px }
 label { display:block; font-weight:650; margin-bottom:9px }
 textarea { display:block; width:100%; height:132px; resize:vertical; border:1px solid #afc3b4; border-radius:9px; padding:16px; font:18px/1.6 ui-monospace,monospace; color:#203b2a; margin-bottom:5px }
+#inputError { display:block; color:#963526; overflow-wrap:anywhere }
+textarea[aria-invalid=true] { border-color:#963526 }
 textarea[readonly] { background:#f2f7f1 }
 .examples { flex-wrap:wrap; background:#fafbf9; border-top:1px solid #dce4dc; font-size:13px }
 .examples button { background:white; border:1px solid #dce4dc; padding:3px 10px }
